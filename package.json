@@ -64,7 +64,7 @@
     "pptxgenjs": "^4.0.1"
   },
   "allowScripts": {
-    "electron@41.7.1": true,
+    "electron@41.10.7": true,
     "tesseract.js@5.1.1": true
   }
 }
